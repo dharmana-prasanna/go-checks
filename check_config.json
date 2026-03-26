@@ -1,0 +1,14 @@
+{
+  "routing": "031111649",
+  "account": "7111921662",
+  "amount": 300000,
+  "checkNumber": "193",
+  "name": "BOB TEST",
+  "address": ["773 STACY DR., APT. 2B", "WHEELING, IL 60090"],
+  "bankName": "CAPTECH Bank",
+  "bankAddress": ["630 EAST MARKET STREET", "GREENWOOD, DE 19950"],
+  "payTo": "JOHN DOE",
+  "amountWords": "Three thousand dollars only",
+  "date": "03/26/2026",
+  "memo": "Test purpose"
+}

@@ -1,0 +1,17 @@
+# Binary
+go-checks
+
+# Output files
+*.x937
+*.tif
+*.tiff
+*.png
+recovered/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
